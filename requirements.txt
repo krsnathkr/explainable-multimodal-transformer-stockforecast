@@ -1,2 +1,6 @@
-pandas
 requests
+torch
+pytorch-lightning
+pytorch-forecasting
+scikit-learn
+pandas
